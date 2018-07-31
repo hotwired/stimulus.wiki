@@ -1,1 +1,1 @@
-Welcome to the stimulus wiki!
+Welcome to the community-maintained Stimulus wiki!
