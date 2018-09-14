@@ -1,1 +1,8 @@
-[Kebab-cased or underscore_cased targets #70](https://github.com/stimulusjs/stimulus/issues/70#issuecomment-359991756)
+# links
+* [home page](https://stimulusjs.org/)
+* [handbook](https://stimulusjs.org/handbook/introduction)
+* [reference](https://stimulusjs.org/reference/controllers)
+* [community (discourse)](https://discourse.stimulusjs.org/)
+
+# tutorials
+* [intro to stimulus (video)](https://www.youtube.com/watch?v=GEJWvMYU5_8)
