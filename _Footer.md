@@ -1,0 +1,1 @@
+[Kebab-cased or underscore_cased targets #70](https://github.com/stimulusjs/stimulus/issues/70#issuecomment-359991756)
