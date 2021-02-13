@@ -1,6 +1,9 @@
-## Controller Extensions
+## Components
 
 * [Stimulus-Flatpickr](https://github.com/adrienpoly/stimulus-flatpickr) — wraps the Flatpickr date picker in a Stimulus controller
+
+## Extensions
+
 * [Stimulus-Use](https://stimulus-use.github.io/stimulus-use) — a collection of composable behaviors for your Stimulus controllers
 
 ## Bundler Helpers
