@@ -12,4 +12,5 @@ Stimulus is part of the [Hotwire](https://hotwire.dev) family of tools for build
 ## From the Community 
 * [[Who Uses Stimulus]]? — a list of the web’s finest apps and sites
 * [[Controllers and Extensions]] — reusable helpers, controller classes, and framework extensions
+* [[Articles]] — longer-form posts about Stimulus
 * [[Examples]] — repos and code snippets that demonstrate Stimulus techniques
