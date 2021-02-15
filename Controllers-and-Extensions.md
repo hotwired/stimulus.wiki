@@ -12,3 +12,6 @@
 
 * <kbd>[stimulus-vite-helpers](https://github.com/ElMassimo/stimulus-vite-helpers)</kbd> — easily load all your Stimulus controllers when using Vite.js
 
+## Hot Module Refresh
+
+* <kbd>[vite-plugin-stimulus-hmr](https://github.com/ElMassimo/vite-plugin-stimulus-hmr)</kbd> — Tweak your Stimulus controllers without reloading the page
