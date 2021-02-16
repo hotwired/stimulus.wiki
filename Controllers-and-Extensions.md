@@ -3,6 +3,7 @@
 * [Stimulus-Flatpickr](https://github.com/adrienpoly/stimulus-flatpickr) — wraps the Flatpickr date picker in a Stimulus controller
 * [Stimulus-Components](https://github.com/stimulus-components/stimulus-components) Configurable and customizable components for common JavaScript behavior
 * [Tailwindcss-Stimulus-Components](https://github.com/excid3/tailwindcss-stimulus-components) A set of StimulusJS components for TailwindCSS 
+* [Stimulus-Library](https://sub-xaero.github.io/stimulus-library/#/) — a collection of common and useful Stimulus controllers
 
 ## Extensions
 
