@@ -9,3 +9,4 @@ Does your app or site use Stimulus? Link to it from this page!
 * [Stack Overflow](https://stackoverflow.com/)
 * [TSMI](https://tsmi.live/)
 * [Mission Met Center](https://www.missionmet.center)
+* [Arrows](https://arrows.to)
